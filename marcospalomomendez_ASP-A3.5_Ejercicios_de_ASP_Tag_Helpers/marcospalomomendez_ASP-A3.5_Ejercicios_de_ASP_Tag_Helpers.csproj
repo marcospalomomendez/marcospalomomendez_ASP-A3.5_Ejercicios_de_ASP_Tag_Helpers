@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>marcospalomomendez_ASP_A3._5_Ejercicios_de_ASP_Tag_Helpers</RootNamespace>
+  </PropertyGroup>
+
+</Project>
